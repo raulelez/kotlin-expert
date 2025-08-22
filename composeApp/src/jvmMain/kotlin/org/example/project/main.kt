@@ -18,7 +18,7 @@ fun App2(){
     var text by remember { mutableStateOf( "Hello World!!") }
 
     MaterialTheme { Button(onClick = {
-        text = "Hellow, desktop!"
+        text = "Hola, Escritorio!"
     }){
         Text(text)
     } }
